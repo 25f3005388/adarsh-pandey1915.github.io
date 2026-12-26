@@ -166,6 +166,34 @@ main, footer { position: relative; z-index: 2; }
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14);
 }
 
+   .nav-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.nav-brand .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #2f9e66; /* matches your green status dot */
+}
+
+.mark-aletheia {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.brand-name {
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  font-size: 0.9rem;
+}
+
+
 .brand {
   font-family: var(--font-display);
   font-weight: 700;
@@ -968,7 +996,22 @@ footer {
      ========================================================= -->
 <div class="nav-wrap">
   <header class="nav-bar">
-    <a class="brand" href="#top"><span class="brand-dot"></span>ADARSH P</a>
+    <a href="#" class="nav-brand">
+  <span class="dot"></span>
+  <svg class="mark-aletheia" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <!-- Outer triangle -->
+    <polygon points="50,10 10,86 90,86" stroke="currentColor" stroke-width="5.5" stroke-linejoin="round"/>
+    <!-- Inverted mid triangle -->
+    <polygon points="30,48 70,48 50,86" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- Inner nested triangle -->
+    <polygon points="50,48 40,67 60,67" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Subtle facet lines -->
+    <line x1="50" y1="10" x2="40" y2="67" stroke="currentColor" stroke-width="3.5"/>
+    <line x1="90" y1="86" x2="30" y2="48" stroke="currentColor" stroke-width="3.5"/>
+  </svg>
+  <span class="brand-name">ALETHEIA</span>
+</a>
+
     <nav aria-label="Primary">
       <ul class="nav-links">
         <li><a href="#studio">Studio</a></li>
